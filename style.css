@@ -1,114 +1,165 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 body {
-    background-color: #e6d3b3;
+    background-color: #F4EADA;
     font-family: 'Inter', system-ui, sans-serif;
     color: #3e2a1f;
 }
 
 /* --- CABEÇALHO --- */
-.home_cabecalho {
-    background-color: #e6d3b3;
-    border-bottom: 2px solid #7a5230;
-}
+  .header_container{
+    background-color: #e6d3b3
 
-.home_container {
-    height: 100px;
-    width: 95%;
+ }
+
+.grupo_header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
     max-width: 1200px;
+    width: 90%;
     margin: 0 auto;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.home_container img {
-    height: auto;
-    width: 100px;
-}
-
-.nav_cabecalho {
-    display: flex;
-    justify-content: space-between;
-    gap: 40px;
-}
-
-.nav_cabecalho a {
-    color: #3e2a1f;
-    font-size: 16px;
-    text-decoration: none;
-}
-
-.nav_cabecalho a:hover {
-    text-decoration: underline;
-}
-
-/* --- FORMULÁRIO E SEÇÃO SUPERIOR --- */
-.signup-form {
+    padding: 8px 0;
     background-color: #e6d3b3;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 15px;
-    padding: 20px;
 }
 
+.grupo_header img {
+    width: 145px;
+    height: auto;
+}
+
+.container_links {
+    display: flex;
+    justify-content: space-between;
+    width: 452px;
+    max-width: 100%;
+    font-size: 17px;
+}
+
+.container_links a {
+    text-decoration: none;
+    color: #3e2a1f;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.container_links a:hover,
+.container_links a:focus-visible {
+    color: #ab8b3d;
+}
+
+.carrinho {
+    display: none;
+    width: 42px;
+    height: 42px;
+    padding: 6px;
+    color: #3e2a1f;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.carrinho svg {
+    width: 100%;
+    height: 100%;
+    fill: currentColor;
+}
+
+/* --- FOTO --- */
 .container {
     display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    min-height: 100vh;
+}
+
+/* Imagem ocupa metade da tela e não encolhe */
+.container img {
+    flex: 0 0 50%;
+   
+    object-fit: cover;
+}
+
+/* Formulário ocupa a outra metade, centralizado */
+.formulario {
+    flex: 1;
+    display: flex;
     flex-direction: column;
-    align-items: center;
-    text-align: center;
-    gap: 16px;
-    margin-top: 19px;
+    justify-content: center;
+    
+    gap: 20px;
+  
+    padding-left: 176px
+}
+
+/* Todos os blocos com a mesma largura */
+.formulario .input-group,
+.formulario .container_login {
+   padding-right: 197px;
+
+    padding: 0;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 6px;
+}
+
+.input-group input {
     width: 100%;
-    max-width: 550px;
-}
-
-.container hr {
-    width: 100%;
-    border: none;
-    border-top: 1px solid #7a5230;
-}
-
-.subtitulo {
-    font-size: 20px;
-}
-
-h1.titulo {
-    font-size: 64px; /* Reduzido de 90px para não quebrar o layout */
-    line-height: 1.1; 
-    font-weight: 700;
-    font-size: 64px;
-    background-image:linear-gradient(1deg, #faf3df, #462b03) ;
-    background-clip: text;
-    -webkit-background-clip: text;
-
-    color: transparent;
-    -webkit-text-fill-color: transparent;
-}
-
-
-.texto {
-    font-size: 20px;
-}
-.container img{
-    width: 80%;
-}
-
-.btn-google {
-    font-size: 18px;
-    width: 100%;
-    max-width: 550px;
     height: 40px;
-    cursor: pointer;
-    background-color: #fff;
-    border: 1px solid #7a5230;
+    padding: 0 12px;
+    border: 1px solid #7a5533;
     border-radius: 4px;
-    color: #3e2a1f;
 }
 
-.linha {
-    font-size: 18px;
-    margin-top: 8px;
+/* Campo de senha: input + olho dentro */
+.linha3 {
+    position: relative;
+    display: block;      /* anula qualquer flex antigo */
+    width: 100%;
 }
+
+.linha3 input {
+    padding-right: 44px; /* espaço para o ícone */
+    width: 502px;
+    padding: 0 10px;
+    border-radius: 4px 0 0 4px;
+}
+
+.linha3 button {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: auto;
+    height: auto;
+    padding: 4px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+/* Botão principal */
+.button1 {
+    width: 100%;
+    height: 44px;
+    background-color: #7a5533;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
 
 /* --- CAMPOS DE LOGIN --- */
 .login {
@@ -120,21 +171,23 @@ h1.titulo {
 }
 
 .input-group {
-    font-size: 15px;
+    font-size: 19px;
     font-weight: 600;
     color: #3e2a1f;
-    margin-bottom: 16px;
+    margin-bottom: 25px;
     display: flex;
     flex-direction: column;
     gap: 6px;
 }
 
 .linha1 input {
-    width: 96%;
+    
     height: 38px;
     padding: 0 10px;
     border: 1px solid #7a5230;
     border-radius: 4px;
+    padding-right: 197px;
+
 }
 
 /* Campo de senha + botão do olho alinhados perfeitamente */
@@ -147,22 +200,22 @@ h1.titulo {
     flex: 1; /* Ocupa todo o espaço restante ao lado do botão */
     height: 36px;
     padding: 0 10px;
-    border: 1px solid #7a5230;
-    border-right: none;
-    border-radius: 4px 0 0 4px;
+    
+    border-radius:3px
 }
 
 .linha3 button {
     width: 42px;
-    height: 38px;
+    height: 36px;
     display: flex;
     align-items: center;
     justify-content: center;
     background-color: #fff;
     border: 1px solid #7a5230;
     border-left: none;
-    border-radius: 0 4px 4px 0;
+  
     cursor: pointer;
+    border-right: none;
 }
 
 /* --- BOTÃO DE ENVIO --- */
@@ -191,109 +244,151 @@ h1.titulo {
 }
 
 /* --- RODAPÉ (MANTIDO CASO USE EM OUTRA PARTE) --- */
-footer {
+footer .base_footer {
+    display: flex;
+    justify-content: center;
     background-color: #e6d3b3;
-    border-top: 2px solid #7a5230;
+    width: 100%;
 }
 
 .footer_container {
-    height: 100px;
-    width: 95%;
+    width: 90%;
     max-width: 1200px;
-    margin: 0 auto;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
+    gap: 16px 24px;
+    padding: 20px 0;
 }
 
 .footer_container img {
+    width: 150px;
     height: auto;
-    width: 100px;
 }
 
-.nav_footer {
+.footer_container span {
+    font-size: 18px;
+    color: #32452c;
+}
+
+.footer_links {
     display: flex;
-    justify-content: space-between;
-    gap: 30px;
+    gap: 24px;
+    font-size: 18px;
 }
 
-.nav_footer a {
-    color: #3e2a1f;
-    font-size: 16px;
+.footer_links a {
     text-decoration: none;
+    color: #32452c;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.footer_links a:hover,
+.footer_links a:focus-visible {
+    text-decoration: underline;
 }
 
 
+.carrinho{
+    width: 20px;
+}
 
-/* --- MÉDIAS (até 768px) --- */
-@media (max-width: 768px) {
-    .home_container {
-        height: auto;
-        padding: 15px 0;
-        flex-direction: column; /* Empilha a logo em cima e o menu embaixo */
-        gap: 15px;
+
+/* MIDIA */
+
+@media screen and (max-width: 1200px) {
+    .container_links {
+        width: auto;
+        gap: 20px;
+        display: none;
     }
 
-    .nav_cabecalho {
+    .banner_container {
         gap: 20px;
     }
-
-    h1.titulo {
-        font-size: 48px; /* Diminui o título para não quebrar feio */
+    .container img{
+        display:none
     }
+    .formulario{
+        padding-left: 0;
+        padding: 48px;
 
-    .subtitulo,
-    .texto {
-        font-size: 18px;
+    }
+    .input-group input{
+        width: 100%;
+
+    }
+    .linha3{
+        width: 100%;
+    }
+    .button1{
+        width: 85%;
     }
 }
 
-/* --- CELULARES (até 480px) --- */
-@media (max-width: 480px) {
-    .home_container img {
-        width: 80px; /* Logo um pouco menor no celular */
+
+@media screen and (max-width: 800px) {
+    .carrinho {
+        display: block;
+        width: 38px;
     }
 
-    .nav_cabecalho {
-        flex-wrap: wrap; 
+
+.container_links {
+        order: 3;
+        width: 100%;
         justify-content: center;
-        gap: 15px;
+        flex-wrap: wrap;
+        gap: 8px 20px;
+        font-size: 13px;
     }
 
-    .nav_cabecalho a {
-        font-size: 14px;
-    }
 
-    .signup-form {
-        padding: 15px;
-    }
-
-    h1.titulo {
-        font-size: 36px;
-    }
-
-    .subtitulo,
-    .texto,
-    .linha {
-        font-size: 16px;
-    }
-
-    .btn-google,
-    .button1 {
-        font-size: 16px;
-        height: 44px; /* Altura do button */
-    }
-
-    /* Caso use o footer no futuro, ele também já fica responsivo */
-    .footer_container {
-        height: auto;
-        padding: 20px 0;
+ .footer_container {
         flex-direction: column;
-        gap: 15px;
         text-align: center;
     }
 
-    .nav_footer {
-        gap: 10px;
+    .footer_container span {
+       
+        display: none;
+    }
+}
+
+
+
+
+@media screen and (max-width: 400px) {
+
+
+.container_produtos,
+
+.footer_container{
+
+
+  width: 92%;
+    }
+
+
+.container_produtos img {
+        width: 100px;
+    }
+
+
+
+.footer_links {
+        font-size: 16px;
+        gap: 20px;
+      
+    }
+}
+
+@media screen and (max-width: 340px) {
+    .container_links {
+        gap: 6px 14px;
+        font-size: 12px;
     }
 }

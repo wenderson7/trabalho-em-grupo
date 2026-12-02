@@ -13,72 +13,78 @@
 </head>
 
 <body>
-     <header class="home_cabecalho">
-        <div class="home_container container_home">
-            <img src="./img/Logo 2.png" alt="Logo da cafeteria">
-            <nav class="nav_cabecalho">
-                <a href="#">nossos cafés</a>
-                <a href="#">fazer login</a>
-                <a href="#">recomendações</a>
-            </nav>
+    <header>
+        <div class=" header_container ">
+            <div class="grupo_header">
+
+
+                <img src="./img/Logo 2.png" alt="Grão & Aroma">
+
+                <nav class="container_links">
+                    <a href="#">início</a>
+                    <a href="#">nossa história</a>
+                    <a href="#">avaliação</a>
+                </nav>
+
+                <button class="carrinho">
+
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M96 128C96 110.3 110.3 96 128 96L480 96C550.7 96 608 153.3 608 224C608 294.7 550.7 352 480 352C480 405 437 448 384 448L192 448C139 448 96 405 96 352L96 128zM544 224C544 188.7 515.3 160 480 160L480 288C515.3 288 544 259.3 544 224zM96 512L480 512C497.7 512 512 526.3 512 544C512 561.7 497.7 576 480 576L96 576C78.3 576 64 561.7 64 544C64 526.3 78.3 512 96 512z"/></svg>
+                </button>
+            </div>
         </div>
     </header>
 
     <main>
-        <form class="signup-form" action="#" method="POST">
-            <section class="container">
-                <span class="subtitulo">sua jornada começa aqui</span>
-                <hr>
-                <h1 class="titulo">crie sua conta</h1>
-                <img class="img" src="./img/Logo 2.png" alt="">
-                <p class="texto">leva menos de um minuto. O café a gente prepara depois.</p>
 
-                <!-- <button type="button" class="btn-google">
-                    continuar com Google
-                </button> -->
-                
-            </section>
+        <section class="login">
+            <form class="signup-form" action="#" method="POST">
 
-            <section class="login">
-                <div class="input-group linha1">
-                    <label for="name">NOME COMPLETO</label>
-                    <input type="text" id="name" name="name" placeholder="Como podemos te chamar?" required>
-                </div>
 
-                <div class="input-group linha1">
-                    <label for="email">E-MAIL</label>
-                    <input type="email" id="email" name="email" placeholder="voce@exemplo.com" required>
-                </div>
+                <div class="container">
+                    <img src="img/Design Sem Nome - 1 - Editado (1).png" alt="">
 
-                <div class="input-group">
-                    <label for="password">CRIE UMA SENHA</label>
-                    <div class="linha3">
-                        <input type="password" id="password" name="password" placeholder="No mínimo 6 caracteres" minlength="6" required>
-                        <button type="button" aria-label="Mostrar senha">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
-                                <circle cx="12" cy="12" r="3"></circle>
-                            </svg>
-                        </button>
+                    <div class="formulario">
+
+                        <div class="input-group linha1">
+                            <label for="email">E-MAIL</label>
+                            <input type="email" id="email" name="email" placeholder="voce@exemplo.com" required>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="password"> SENHA</label>
+                            <div class="linha3">
+                                <input type="password" id="password" name="password"
+                                    placeholder="No mínimo 6 caracteres" minlength="6" required>
+                                <button type="button" aria-label="Mostrar senha">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                        <circle cx="12" cy="12" r="3"></circle>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="container_login linha2">
+                            <button class="button1">
+                                Finalize aqui
+                            </button>
+                        </div>
                     </div>
                 </div>
-            <div class="container_login linha2">
-                <button class="button1">
-                    Crie sua conta aqui
-                </button>
-            </div>
+            </form>
         </section>
-    </form>
-    <footer>
-        <div class=" footer_container">
-            <img src="./img/Logo 2.png" alt="">
-            <span>© 2026 Bolos do Jacquin. A excelência da patisserie francesa.</span>
-            <nav class="nav_footer">
-                <a href="">facebook</a>
-                <a href="">Intagran</a>
-            </nav>
-        </div>
-    </footer>
+        <footer>
+            <div class="base_footer">
+                <div class="footer_container">
+                    <img src="./img/Logo 2.png" alt="Grão & Aroma">
+                    <span>©café de verdade, para sentir</span>
+                    <nav class="footer_links">
+                        <a href="#">instagram</a>
+                        <a href="#">whatsapp</a>
+                    </nav>
+                </div>
+            </div>
+        </footer>
 </body>
 
 </html>
